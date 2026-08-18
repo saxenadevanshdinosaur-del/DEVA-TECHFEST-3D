@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TECHFEST — Enter the Realm</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="loading">
+        INITIALIZING TECHFEST...
+    </div>
+
+    <div id="hud">
+
+        <div class="logo">
+            TECHFEST
+            <span>2027</span>
+        </div>
+
+        <div class="scroll">
+            SCROLL TO ENTER
+        </div>
+
+    </div>
+
+    <canvas id="experience"></canvas>
+    <div class="core-overlay"></div>
+
+    <main class="portal-layout">
+        <section class="intro-panel">
+            <p class="eyebrow">PHASE 01</p>
+            <h1>Enter the <span>Purple Core</span></h1>
+            <p class="lead">
+                Step into a new dimension where creativity, competition, and imagination collide.
+            </p>
+        </section>
+
+        <section class="showcase-panel">
+            <div class="showcase-image" aria-label="Featured Techfest experience"></div>
+            <div class="showcase-copy">
+                <span class="showcase-tag">Immersive Challenge</span>
+                <h2 class="showcase-title">Cyber Arena</h2>
+                <p class="showcase-text">
+                    A high-energy zone where teams build, battle, and innovate under pressure.
+                </p>
+            </div>
+        </section>
+
+     <section class="feature-grid" aria-label="Techfest categories">
+
+    <article class="feature-card purple active" data-feature="competitions">
+        <span class="feature-index">01</span>
+        <h3>Competitions</h3>
+
+        <div class="feature-details">
+            <p>
+                Battle through technical challenges, robotics,
+                AI, design, and innovation-driven competitions.
+            </p>
+        </div>
+    </article>
+
+    <article class="feature-card blue" data-feature="workshops">
+        <span class="feature-index">02</span>
+        <h3>Workshops</h3>
+
+        <div class="feature-details">
+            <p>
+                Learn from experts, build practical projects,
+                and explore emerging technologies hands-on.
+            </p>
+        </div>
+    </article>
+
+    <article class="feature-card cyan" data-feature="sponsors">
+        <span class="feature-index">03</span>
+        <h3>Sponsors</h3>
+
+        <div class="feature-details">
+            <p>
+                Explore brand partnerships, innovation backing,
+                and the supporters making this experience possible.
+            </p>
+        </div>
+    </article>
+
+    <article class="feature-card orange" data-feature="tickets-stay">
+        <span class="feature-index">04</span>
+        <h3>Tickets &amp; Stay</h3>
+
+        <div class="feature-details">
+            <p>
+                Plan your visit with pass details, travel support,
+                and comfortable stay options for the event journey.
+            </p>
+        </div>
+    </article>
+
+</section>   
+    </main>
+
+    <div id="scroll-space"></div>
+
+    <script type="module" src="main.js"></script>
+
+</body>
+</html>
